@@ -1,4 +1,4 @@
-let marks = 2;
+let marks = 75;
 
 if (marks >= 80) {
     console.log("Your Grade: A+");
